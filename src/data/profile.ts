@@ -4,7 +4,7 @@
  */
 
 // UPDATE BEFORE DEPLOY
-const SITE_URL = "https://eliavnevo.com";
+const SITE_URL = "https://eliav-nevo-portfolio.vercel.app";
 const EMAIL = "Eliav604@gmail.com";
 const LINKEDIN_URL = "https://www.linkedin.com/in/eliav-nevo-2a48072b6";
 const GITHUB_URL = "https://github.com/eliav604-ops";
