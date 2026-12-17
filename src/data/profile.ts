@@ -220,6 +220,8 @@ export const profile = {
     ],
     tabs: flagshipTabs,
     chartSlot: {
+      // Set to true once the validation charts are ready to plug in.
+      enabled: false,
       label: "Clinical Validation Charts & Metrics Slot",
       hint: "Drop in two side-by-side PNG charts or Recharts graphs here.",
       panels: [

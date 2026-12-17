@@ -6,6 +6,8 @@ import { FlagshipTabs } from "./FlagshipTabs";
 
 export function Flagship() {
   const f = profile.flagship;
+  // Widened to boolean so the slot markup stays type-checked while it is hidden.
+  const showChartSlot = f.chartSlot.enabled as boolean;
 
   return (
     <section
@@ -49,6 +51,7 @@ export function Flagship() {
           <FlagshipTabs tabs={f.tabs} />
         </Reveal>
 
+        {showChartSlot ? (
         <Reveal delay={0.05} className="mt-14">
           <figure
             aria-label={f.chartSlot.label}
@@ -75,6 +78,7 @@ export function Flagship() {
             </div>
           </figure>
         </Reveal>
+        ) : null}
       </div>
     </section>
   );
