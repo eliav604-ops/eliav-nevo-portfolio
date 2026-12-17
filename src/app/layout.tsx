@@ -26,8 +26,9 @@ export const metadata: Metadata = {
     siteName: profile.name,
     type: "website",
   },
+  // Images come from src/app/opengraph-image.tsx (Twitter reuses the Open Graph image).
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: profile.metaTitle,
     description: profile.metaDescription,
   },

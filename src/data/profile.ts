@@ -146,11 +146,24 @@ export const profile = {
   ],
   headerCta: { label: "Get in Touch", href: "#contact" },
 
+  // Text for the generated social-share image (src/app/opengraph-image.tsx)
+  og: {
+    subtitle: "Economist · MedTech Operator · AI Builder",
+    proof: "$10M+ MedTech Funding · Ex-LeumiTech · Clinical ML & AI Systems",
+    alt: "Eliav Nevo: Economist, MedTech Operator and AI Builder",
+  },
+
   hero: {
     eyebrow: "ECONOMIST · MEDTECH OPERATOR · AI BUILDER",
     headline: "Bridging financial rigor and shipped AI systems.",
     subheadline:
       "Economics and MBA background, $10M+ raised in MedTech advisory, and credit risk and financial modeling at LeumiTech. Now building data-driven AI products and operational software from 0 to 1.",
+    // Set enabled: true after adding public/images/eliav.jpg
+    portrait: {
+      enabled: false,
+      src: "/images/eliav.jpg",
+      alt: "Eliav Nevo",
+    },
     primaryCta: { label: "Explore Flagship Case Study", href: "#flagship" },
     secondaryCta: { label: "LinkedIn ↗" }, // href resolves to links.linkedin (opens in a new tab)
     credibility: [
@@ -166,7 +179,7 @@ export const profile = {
       {
         metric: "0 → 1",
         label:
-          "Production AI apps, clinical ML validation and billing automations",
+          "AI apps, clinical ML validation, and production billing automations",
       },
     ],
   },
@@ -257,7 +270,7 @@ export const profile = {
   systems: {
     id: "systems",
     eyebrow: "SELECTED SYSTEMS",
-    title: "Production builds, framed as business problems.",
+    title: "Systems I have built, framed as business problems.",
     intro:
       "Each entry leads with the problem and the outcome. Technical depth is one click away.",
   },
