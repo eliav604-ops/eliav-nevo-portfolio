@@ -1,13 +1,13 @@
-import { BarChart3 } from "lucide-react";
+import Image from "next/image";
 import { profile } from "@/data/profile";
 import { Reveal } from "@/components/ui/Reveal";
-import { Eyebrow, Tag } from "@/components/ui/Tag";
+import { Eyebrow } from "@/components/ui/Tag";
 import { FlagshipTabs } from "./FlagshipTabs";
 
 export function Flagship() {
   const f = profile.flagship;
-  // Widened to boolean so the slot markup stays type-checked while it is hidden.
-  const showChartSlot = f.chartSlot.enabled as boolean;
+  // Widened to boolean so the chart markup stays type-checked when it is switched off.
+  const showCharts = f.chartSlot.enabled as boolean;
 
   return (
     <section
@@ -47,37 +47,57 @@ export function Flagship() {
           </div>
         </Reveal>
 
+        {/* Key numbers: always visible, no tab click needed */}
+        <Reveal delay={0.05} className="mt-10">
+          <dl className="grid gap-px overflow-hidden rounded-xl border border-line bg-line sm:grid-cols-2">
+            {f.keyNumbers.map((n) => (
+              <div
+                key={n.value}
+                className="flex flex-col gap-1 bg-bg px-5 py-5 sm:flex-row sm:items-baseline sm:gap-5 sm:px-6"
+              >
+                <dt className="font-mono text-3xl font-medium tracking-tight text-accent">
+                  {n.value}
+                </dt>
+                <dd className="text-sm leading-snug text-muted">{n.label}</dd>
+              </div>
+            ))}
+          </dl>
+        </Reveal>
+
         <Reveal delay={0.05} className="mt-12">
           <FlagshipTabs tabs={f.tabs} />
         </Reveal>
 
-        {showChartSlot ? (
-        <Reveal delay={0.05} className="mt-14">
-          <figure
-            aria-label={f.chartSlot.label}
-            className="rounded-xl border border-dashed border-ink/25 bg-bg p-5 sm:p-7"
-          >
-            <figcaption className="flex flex-wrap items-center gap-3">
-              <BarChart3 className="size-4 text-accent" aria-hidden="true" />
-              <span className="font-mono text-xs font-medium uppercase tracking-[0.12em] text-ink">
-                {f.chartSlot.label}
-              </span>
-              <Tag tone="warning">SLOT</Tag>
-            </figcaption>
-            <p className="mt-2 text-sm text-muted">{f.chartSlot.hint}</p>
+        {showCharts ? (
+          <div className="mt-16">
+            <Reveal>
+              <h3 className="font-mono text-xs font-medium uppercase tracking-[0.12em] text-accent">
+                {f.chartSlot.heading}
+              </h3>
+            </Reveal>
 
-            <div className="mt-5 grid gap-4 md:grid-cols-2">
-              {f.chartSlot.panels.map((label) => (
-                <div
-                  key={label}
-                  className="grid aspect-[16/10] place-items-center rounded-lg border border-line bg-card p-4 text-center"
-                >
-                  <span className="font-mono text-xs text-muted">{label}</span>
-                </div>
+            <div className="mt-5 grid gap-6 md:grid-cols-2">
+              {f.chartSlot.charts.map((chart, i) => (
+                <Reveal key={chart.src} delay={i * 0.07} className="h-full">
+                  <figure className="flex h-full flex-col rounded-xl border border-line bg-bg p-3 sm:p-4">
+                    <div className="overflow-hidden rounded-lg border border-line bg-white">
+                      <Image
+                        src={chart.src}
+                        alt={chart.alt}
+                        width={chart.width}
+                        height={chart.height}
+                        sizes="(min-width: 1152px) 540px, (min-width: 768px) 45vw, 92vw"
+                        className="h-auto w-full"
+                      />
+                    </div>
+                    <figcaption className="mt-4 px-1 pb-1 text-sm leading-relaxed text-muted">
+                      {chart.caption}
+                    </figcaption>
+                  </figure>
+                </Reveal>
               ))}
             </div>
-          </figure>
-        </Reveal>
+          </div>
         ) : null}
       </div>
     </section>

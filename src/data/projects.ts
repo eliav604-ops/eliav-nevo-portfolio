@@ -48,7 +48,7 @@ export const projects: Project[] = [
     solutionBuilt:
       "Built and deployed a Python and Streamlit billing automation service that ingests raw Boostapp Excel attendance exports, validates per-student line items, and executes batch invoice generation via the Takbul API on demand.",
     impactOrStatus:
-      "Live in production. Compresses hours of manual monthly invoicing into a single upload workflow that generates hundreds of accurate per-student invoices in minutes.",
+      "Live in production for an active client. Compresses hours of manual monthly invoicing into a single upload workflow, generating hundreds of compliant per-student tax invoices in minutes and saving hundreds of minutes every billing cycle.",
     techStack: [
       "Python",
       "Streamlit",
@@ -85,9 +85,9 @@ export const projects: Project[] = [
     businessProblem:
       "Parents raising bilingual children at home struggle with real-time vocabulary gaps in everyday parenting routines, while generic language apps teach textbook phrases irrelevant to childcare.",
     solutionBuilt:
-      "Architected and shipped a full-stack mobile application with 5 production Supabase Edge Functions (ai-tutor, situation-sentences, phrase-playground, nightly-expand, generate-story), featuring an on-demand situation-sentence generator, persistent family context memory, Tinder-style rapid-fire spaced practice, and a 5,000-word frequency progress tracker.",
+      "Architected and built a full-stack mobile application with 5 production Supabase Edge Functions (ai-tutor, situation-sentences, phrase-playground, nightly-expand, generate-story), featuring an on-demand situation-sentence generator, persistent family context memory, Tinder-style rapid-fire spaced practice, and a 5,000-word frequency progress tracker.",
     impactOrStatus:
-      "Shipped to production on iOS and Android (React Native and Expo) with live LLM-backed edge endpoints and personalized vocabulary retention tracking.",
+      "In active development (React Native & Expo) with live LLM-backed Supabase Edge Functions, contextual sentence generation, and personalized vocabulary retention tracking.",
     techStack: [
       "React Native",
       "Expo",

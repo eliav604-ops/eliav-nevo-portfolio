@@ -70,9 +70,10 @@ export function TrackRecord() {
                     <p className="text-[15px] font-medium text-ink">
                       {e.degree}
                     </p>
-                    {e.school ? (
-                      <p className="text-sm text-muted">{e.school}</p>
-                    ) : null}
+                    <p className="text-sm text-muted">
+                      {e.school}
+                      <span className="ml-2 font-mono text-xs">{e.years}</span>
+                    </p>
                   </li>
                 ))}
               </ul>

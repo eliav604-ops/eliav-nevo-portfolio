@@ -5,7 +5,7 @@
 
 // UPDATE BEFORE DEPLOY
 const SITE_URL = "https://eliav-nevo-portfolio.vercel.app";
-const EMAIL = "Eliav604@gmail.com";
+const EMAIL = "eliav604@gmail.com";
 const LINKEDIN_URL = "https://www.linkedin.com/in/eliav-nevo-2a48072b6";
 const GITHUB_URL = "https://github.com/eliav604-ops";
 
@@ -143,7 +143,6 @@ export const profile = {
     { label: "Flagship", href: "#flagship" },
     { label: "Systems", href: "#systems" },
     { label: "Track Record", href: "#track-record" },
-    { label: "Contact", href: "#contact" },
   ],
   headerCta: { label: "Get in Touch", href: "#contact" },
 
@@ -153,11 +152,11 @@ export const profile = {
     subheadline:
       "Economics and MBA background, $10M+ raised in MedTech advisory, and credit risk and financial modeling at LeumiTech. Now building data-driven AI products and operational software from 0 to 1.",
     primaryCta: { label: "Explore Flagship Case Study", href: "#flagship" },
-    secondaryCta: { label: "Contact / LinkedIn" }, // href resolves to links.linkedin
+    secondaryCta: { label: "LinkedIn ↗" }, // href resolves to links.linkedin (opens in a new tab)
     credibility: [
       {
         metric: "$10M+",
-        label: "Capital raised co-leading early-stage MedTech advisory",
+        label: "Combined equity and debt funding raised across early-stage MedTech ventures",
       },
       {
         metric: "Ex-LeumiTech",
@@ -201,7 +200,7 @@ export const profile = {
     eyebrow: "FLAGSHIP CASE STUDY",
     title: "SIP — Sleep Insight for Parents",
     framing:
-      "A research-grade ML and wearable prototype that characterizes infant sleep states and separates self-soothing from full awakening in real time, using Polar peripheral PPG and a leg accelerometer. Built as a non-diagnostic proof of concept with explicit clinical boundaries.",
+      "A clinical-benchmark ML and wearable prototype that characterizes infant sleep states and separates self-soothing from full awakening in real time, using Polar peripheral PPG and a leg accelerometer. Built as a non-diagnostic proof of concept with explicit clinical boundaries.",
     facts: [
       { label: "Sensors", value: "Polar PPG · Leg accelerometer" },
       {
@@ -218,15 +217,39 @@ export const profile = {
       },
       { label: "Scope", value: "Non-diagnostic proof of concept" },
     ],
+    keyNumbers: [
+      {
+        value: "n=250",
+        label:
+          "labeled clinical events · NCH Sleep DataBank · ages 6–14 months",
+      },
+      {
+        value: "n=119",
+        label: "labeled home Polar alerts · 62 true awakenings, 57 false",
+      },
+    ],
     tabs: flagshipTabs,
     chartSlot: {
-      // Set to true once the validation charts are ready to plug in.
-      enabled: false,
-      label: "Clinical Validation Charts & Metrics Slot",
-      hint: "Drop in two side-by-side PNG charts or Recharts graphs here.",
-      panels: [
-        "Chart A — e.g. home wearable validation",
-        "Chart B — e.g. PSG clinical validation",
+      // Set to false to hide the validation charts.
+      enabled: true,
+      heading: "Validation evidence",
+      charts: [
+        {
+          src: "/images/sip/pre-arousal-vlf-psg.jpg",
+          width: 2400,
+          height: 1792,
+          alt: "Density plot of the subject-normalized VLF ratio in the 10 minutes before arousal, from NCH Sleep DataBank infants aged 6 to 14 months. The micro-arousal curve (n=205) and the full-awakening curve (n=45) overlap almost completely; the medians are -0.33 and -0.34.",
+          caption:
+            "Clinical PSG benchmark (NCH Sleep DataBank, n=250 events): pre-arousal VLF ratio distributions overlap completely (medians -0.33 vs. -0.34), confirming the physiological ceiling before onset.",
+        },
+        {
+          src: "/images/sip/polar-feature-importance.jpg",
+          width: 2400,
+          height: 1792,
+          alt: "Horizontal bar chart of random forest Gini feature importance for home Polar alerts (n=119, window -180 s to +150 s). Leg-movement burden (AUC) ranks highest at 0.147, followed by VLF power versus own baseline 0.129, cumulative movement time 0.116, heart-rate recovery time 0.110, heart-rate recovery slope 0.108, time VLF stays elevated 0.103 and peak heart-rate rise 0.102.",
+          caption:
+            "Home Polar wearable data (n=119 labeled alerts, -180s to +150s): post-onset separation distributes across leg-movement integral (AUC) and autonomic recovery features rather than a single signal.",
+        },
       ],
     },
   },
@@ -245,19 +268,19 @@ export const profile = {
     title: "Capital, credit and code, in that order.",
     timeline: [
       {
-        period: "Present",
+        period: "2026 – Present",
         role: "Independent AI Builder & Consultant",
         org: "Self-employed",
         body: "Building custom AI workflows, SaaS platforms, billing automations, and the SIP infant sleep ML prototype.",
       },
       {
-        period: "LeumiTech · Bank Leumi",
+        period: "2025",
         role: "Startup & Credit Risk Analyst",
         org: "LeumiTech, Bank Leumi",
         body: "Performed credit risk underwriting, evaluated high-growth technology companies, and constructed complex financial models.",
       },
       {
-        period: "Prior to Bank Leumi",
+        period: "2023 – 2025",
         role: "MedTech Startup Advisory & Capital Raising",
         org: "With veteran angel investor Yigal Tamir",
         body: "Partnered with veteran angel investor Yigal Tamir to advise early-stage medical technology ventures at critical inflection points: building 5-year cash flow models, cap tables, and investor decks that helped raise over $10M.",
@@ -267,12 +290,14 @@ export const profile = {
       period: "Education",
       items: [
         {
-          degree: "MBA Candidate, Entrepreneurship & Innovation",
-          school: "Ben-Gurion University",
+          degree: "MBA Candidate, Innovation & High-Tech",
+          school: "Ben-Gurion University of the Negev",
+          years: "2025 – Present",
         },
         {
           degree: "B.A. in Economics & Philosophy",
-          school: "",
+          school: "Hebrew University of Jerusalem",
+          years: "2020 – 2023",
         },
       ],
     },

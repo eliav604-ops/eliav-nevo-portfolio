@@ -7,6 +7,9 @@ import { Intersection } from "@/components/sections/Intersection";
 import { Systems } from "@/components/sections/Systems";
 import { TrackRecord } from "@/components/sections/TrackRecord";
 
+// Re-generate the static page daily so the footer year never goes stale.
+export const revalidate = 86400;
+
 export default function Home() {
   return (
     <>
