@@ -1,4 +1,4 @@
-import { Check } from "lucide-react";
+import { Check, Download } from "lucide-react";
 import { profile } from "@/data/profile";
 import { buttonClasses } from "@/components/ui/Button";
 import { GitHubIcon, LinkedInIcon } from "@/components/ui/BrandIcons";
@@ -65,6 +65,14 @@ export function Contact() {
                 <LinkedInIcon className="size-4" />
                 LinkedIn
                 <span className="sr-only"> (opens in new tab)</span>
+              </a>
+              <a
+                href={links.cv}
+                download={links.cvFileName}
+                className={buttonClasses("secondary", "md")}
+              >
+                <Download className="size-4" aria-hidden="true" />
+                {profile.hero.cvCta.label}
               </a>
               <a
                 href={links.github}

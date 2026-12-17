@@ -121,7 +121,7 @@ export default async function Image() {
                 src={portrait}
                 width={280}
                 height={350}
-                style={{ width: 280, height: 350, objectFit: "cover", objectPosition: "50% 20%" }}
+                style={{ width: 280, height: 350, objectFit: "cover", objectPosition: "50% 8%" }}
               />
             ) : (
               <div

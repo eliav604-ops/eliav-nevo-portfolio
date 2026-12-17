@@ -34,6 +34,7 @@ interface LinkButtonProps {
   size?: Size;
   className?: string;
   external?: boolean;
+  download?: string;
   onClick?: () => void;
 }
 
@@ -44,6 +45,7 @@ export function LinkButton({
   size,
   className,
   external,
+  download,
   onClick,
 }: LinkButtonProps) {
   return (
@@ -52,6 +54,7 @@ export function LinkButton({
       onClick={onClick}
       className={buttonClasses(variant, size, className)}
       {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+      {...(download ? { download } : {})}
     >
       {children}
     </a>

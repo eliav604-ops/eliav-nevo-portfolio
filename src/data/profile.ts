@@ -137,6 +137,9 @@ export const profile = {
     email: EMAIL,
     linkedin: LINKEDIN_URL,
     github: GITHUB_URL,
+    // Served from public/Eliav-Nevo-CV.pdf (exported from "Eliav Nevo cv_2026 np")
+    cv: "/Eliav-Nevo-CV.pdf",
+    cvFileName: "Eliav-Nevo-CV.pdf",
   },
 
   nav: [
@@ -158,14 +161,14 @@ export const profile = {
     headline: "Bridging financial rigor and shipped AI systems.",
     subheadline:
       "Economics and MBA background, $10M+ raised in MedTech advisory, and credit risk and financial modeling at LeumiTech. Now building data-driven AI products and operational software from 0 to 1.",
-    // Set enabled: true after adding public/images/eliav.jpg
     portrait: {
-      enabled: false,
+      enabled: true,
       src: "/images/eliav.jpg",
       alt: "Eliav Nevo",
     },
     primaryCta: { label: "Explore Flagship Case Study", href: "#flagship" },
     secondaryCta: { label: "LinkedIn ↗" }, // href resolves to links.linkedin (opens in a new tab)
+    cvCta: { label: "Download CV" },
     credibility: [
       {
         metric: "$10M+",

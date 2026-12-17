@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Download } from "lucide-react";
 import { profile } from "@/data/profile";
 import { cn } from "@/lib/cn";
 import { LinkButton } from "@/components/ui/Button";
@@ -31,7 +31,7 @@ export function Hero() {
                     fill
                     priority
                     sizes="(min-width: 1024px) 272px, 112px"
-                    className="object-cover object-top"
+                    className="object-cover object-[center_12%]"
                   />
                 </div>
               </div>
@@ -48,13 +48,21 @@ export function Hero() {
               <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-muted">
                 {hero.subheadline}
               </p>
-              <div className="mt-9 flex flex-col gap-3 sm:flex-row">
+              <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <LinkButton href={hero.primaryCta.href}>
                   {hero.primaryCta.label}
                   <ArrowRight className="size-4" aria-hidden="true" />
                 </LinkButton>
                 <LinkButton href={links.linkedin} variant="secondary" external>
                   {hero.secondaryCta.label}
+                </LinkButton>
+                <LinkButton
+                  href={links.cv}
+                  variant="secondary"
+                  download={links.cvFileName}
+                >
+                  <Download className="size-4" aria-hidden="true" />
+                  {hero.cvCta.label}
                 </LinkButton>
               </div>
             </div>
