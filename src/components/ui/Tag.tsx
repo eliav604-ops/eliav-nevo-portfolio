@@ -26,8 +26,11 @@ export function Tag({ children, tone = "neutral", className }: TagProps) {
 
 export function Eyebrow({ children }: { children: ReactNode }) {
   return (
-    <p className="font-mono text-xs font-medium uppercase tracking-[0.14em] text-accent">
-      {children}
-    </p>
+    <div>
+      <span aria-hidden="true" className="mb-4 block h-[3px] w-8 bg-spark" />
+      <p className="font-mono text-xs font-medium uppercase tracking-[0.14em] text-accent">
+        {children}
+      </p>
+    </div>
   );
 }

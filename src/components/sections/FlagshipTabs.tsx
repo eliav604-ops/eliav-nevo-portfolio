@@ -52,9 +52,9 @@ export function FlagshipTabs({ tabs }: { tabs: Tabs }) {
               tabIndex={selected ? 0 : -1}
               onClick={() => setActive(key)}
               className={cn(
-                "relative -mb-px whitespace-nowrap border-b-2 px-4 py-3 text-sm font-medium transition-colors",
+                "relative whitespace-nowrap border-b-2 px-4 py-3 text-sm font-medium transition-colors",
                 selected
-                  ? "border-accent text-ink"
+                  ? "border-spark text-ink"
                   : "border-transparent text-muted hover:text-ink",
               )}
             >

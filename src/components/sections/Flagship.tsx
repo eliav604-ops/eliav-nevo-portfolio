@@ -80,14 +80,14 @@ export function Flagship() {
               {f.chartSlot.charts.map((chart, i) => (
                 <Reveal key={chart.src} delay={i * 0.07} className="h-full">
                   <figure className="flex h-full flex-col rounded-xl border border-line bg-bg p-3 sm:p-4">
-                    <div className="overflow-hidden rounded-lg border border-line bg-white">
+                    <div className="overflow-hidden rounded-lg border border-line bg-card">
                       <Image
                         src={chart.src}
                         alt={chart.alt}
                         width={chart.width}
                         height={chart.height}
                         sizes="(min-width: 1152px) 540px, (min-width: 768px) 45vw, 92vw"
-                        className="h-auto w-full"
+                        className="h-auto w-full mix-blend-multiply"
                       />
                     </div>
                     <figcaption className="mt-4 px-1 pb-1 text-sm leading-relaxed text-muted">

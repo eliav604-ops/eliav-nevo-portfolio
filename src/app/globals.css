@@ -1,14 +1,17 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-bg: #fafafa;
-  --color-card: #ffffff;
-  --color-line: #e5e7eb;
-  --color-ink: #111827;
-  --color-muted: #4b5563;
-  --color-accent: #1e3a5f;
-  --color-accent-hover: #162b47;
-  --color-accent-soft: #eef2f7;
+  /* Main pair: ivory + cobalt */
+  --color-bg: #f6f1e7;
+  --color-card: #fffcf6;
+  --color-line: #e5ddce;
+  --color-ink: #161c2a;
+  --color-muted: #54565f;
+  --color-accent: #1d4e89;
+  --color-accent-hover: #163d6d;
+  --color-accent-soft: #e5ecf4;
+  /* Terracotta: small marks only (heading rule, active tab, current role). Never text or fills. */
+  --color-spark: #c0603a;
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;

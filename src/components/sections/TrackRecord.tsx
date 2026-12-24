@@ -33,7 +33,7 @@ export function TrackRecord() {
                   aria-hidden="true"
                   className={`absolute -left-[5px] top-2 size-[9px] rounded-full border ${
                     i === 0
-                      ? "border-accent bg-accent"
+                      ? "border-spark bg-spark"
                       : "border-ink/40 bg-bg"
                   }`}
                 />

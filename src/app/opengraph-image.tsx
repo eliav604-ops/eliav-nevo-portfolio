@@ -9,13 +9,14 @@ export const contentType = "image/png";
 
 // Brand tokens (mirrors globals.css)
 const C = {
-  bg: "#FAFAFA",
-  card: "#FFFFFF",
-  line: "#E5E7EB",
-  ink: "#111827",
-  muted: "#4B5563",
-  accent: "#1E3A5F",
-  accentSoft: "#EEF2F7",
+  bg: "#F6F1E7",
+  card: "#FFFCF6",
+  line: "#E5DDCE",
+  ink: "#161C2A",
+  muted: "#54565F",
+  accent: "#1D4E89",
+  accentSoft: "#E5ECF4",
+  spark: "#C0603A",
 };
 
 const fontDir = (pkg: string) =>
@@ -72,7 +73,7 @@ export default async function Image() {
                 display: "flex",
                 width: 56,
                 height: 4,
-                background: C.accent,
+                background: C.spark,
                 marginBottom: 36,
               }}
             />
