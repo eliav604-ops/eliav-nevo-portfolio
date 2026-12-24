@@ -143,7 +143,7 @@ function ProjectDetails({ project }: { project: Project }) {
       <p className="text-[15px] leading-relaxed text-muted">{project.tagline}</p>
 
       <DetailBlock label="The Problem" text={project.businessProblem} />
-      <DetailBlock label="What I Built" text={project.solutionBuilt} />
+      <DetailBlock label="Solution Architecture" text={project.solutionBuilt} />
       <DetailBlock label="Outcome / Status" text={project.impactOrStatus} />
 
       {d?.summary ? (

@@ -62,12 +62,12 @@ export const projects: Project[] = [
           heading: "Workflow",
           points: [
             "Upload the raw Boostapp Excel attendance export.",
-            "Validate per-student line items before anything is billed.",
-            "Generate invoices in batch through the Takbul API, on demand.",
+            "Validate per-student line items prior to invoice issuance.",
+            "Generate invoices in batch through the Takbul API on demand.",
           ],
         },
         {
-          heading: "Why it matters",
+          heading: "Operational impact",
           points: [
             "Replaces a manual, error-prone monthly spreadsheet-to-invoice routine.",
             "One upload produces hundreds of per-student invoices in minutes.",
@@ -85,7 +85,7 @@ export const projects: Project[] = [
     businessProblem:
       "Parents raising bilingual children at home struggle with real-time vocabulary gaps in everyday parenting routines, while generic language apps teach textbook phrases irrelevant to childcare.",
     solutionBuilt:
-      "Architected and built a full-stack mobile application with 5 production Supabase Edge Functions (ai-tutor, situation-sentences, phrase-playground, nightly-expand, generate-story), featuring an on-demand situation-sentence generator, persistent family context memory, Tinder-style rapid-fire spaced practice, and a 5,000-word frequency progress tracker.",
+      "Architected and built a full-stack mobile application with 5 production Supabase Edge Functions (ai-tutor, situation-sentences, phrase-playground, nightly-expand, generate-story), featuring an on-demand contextual sentence generator, persistent family context memory, swipe-based spaced repetition, and a 5,000-word frequency progress tracker.",
     impactOrStatus:
       "In active development (React Native & Expo) with live LLM-backed Supabase Edge Functions, contextual sentence generation, and personalized vocabulary retention tracking.",
     techStack: [
@@ -110,9 +110,9 @@ export const projects: Project[] = [
         {
           heading: "Product features",
           points: [
-            "On-demand situation-sentence generator for real parenting moments.",
+            "On-demand contextual sentence generator tailored to daily childcare routines.",
             "Persistent family context memory.",
-            "Tinder-style rapid-fire spaced practice.",
+            "Swipe-based spaced repetition for active recall.",
             "5,000-word frequency progress tracker.",
           ],
         },

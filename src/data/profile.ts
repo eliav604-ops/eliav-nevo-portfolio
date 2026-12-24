@@ -46,19 +46,19 @@ export interface FlagshipTabsData {
 const flagshipTabs: FlagshipTabsData = {
   overview: {
     label: "Overview",
-    lead: "The question behind SIP: how much of an infant's sleep-state and arousal signal can be recovered from low-burden peripheral sensors, and where does that signal stop? The project answers both halves, and reports the limits as plainly as the wins.",
+    lead: "SIP investigates how much of an infant's sleep-state and arousal signal can be recovered from low-burden peripheral sensors—and where that signal reaches its physiological boundary. The study documents both validated separation and negative results with equal rigor.",
     highlights: [
       {
         title: "Two independent datasets",
-        body: "Longitudinal home wearable recordings and a clinical polysomnography (PSG) benchmark from Nationwide Children's Hospital (NCH Sleep DataBank on PhysioNet), so conclusions are tested against a clinical reference.",
+        body: "Longitudinal home wearable recordings and a clinical polysomnography (PSG) benchmark from Nationwide Children's Hospital (NCH Sleep DataBank on PhysioNet), anchoring evaluation against a clinical reference.",
       },
       {
-        title: "A negative result, stated plainly",
-        body: "Pre-arousal prediction hits a physiological ceiling at chance level. Real-time separation of self-soothing from true awakening does not. The work reports both.",
+        title: "Documented negative results",
+        body: "Pre-arousal prediction reaches a physiological ceiling at chance level, whereas post-onset separation of self-soothing from full awakening shows measurable signal. Both outcomes are reported explicitly.",
       },
       {
         title: "Clear clinical boundaries",
-        body: "Non-diagnostic by design. It characterizes autonomic and movement patterns; it does not claim to diagnose or to replace clinical monitoring.",
+        body: "Non-diagnostic by design. The system characterizes autonomic and movement patterns without claiming diagnostic capability or replacing clinical monitoring.",
       },
     ],
   },
@@ -99,8 +99,8 @@ const flagshipTabs: FlagshipTabsData = {
         metric: { value: "~2.1 min", label: "average lead time (2.26 min median)" },
       },
       {
-        title: "A biological prediction ceiling, demonstrated",
-        body: "400-tree Random Forest, XGBoost and Logistic Regression models with subject-level Z-score normalization could not predict arousal ahead of time (5–10 min before onset in clinical PSG, 3 min at home). Pre-onset HR, VLF and LF/HF distributions overlap completely.",
+        title: "Demonstrated biological prediction ceiling",
+        body: "400-tree Random Forest, XGBoost, and Logistic Regression models with subject-level Z-score normalization could not predict arousal ahead of onset (5–10 min pre-onset in clinical PSG; 3 min at home), as pre-onset HR, VLF, and LF/HF distributions overlap completely.",
         metric: {
           value: "PR-AUC 0.169–0.282",
           label: "vs. ~0.16–0.19 random-chance baseline",
@@ -108,15 +108,15 @@ const flagshipTabs: FlagshipTabsData = {
       },
       {
         title: "Real-time separation of self-soothing from awakening",
-        body: "Widening the window to capture post-onset recovery (−180 s to +150 s) lifted 5-fold CV Random Forest accuracy on accelerometer-equipped home events. The drivers were heart-rate recovery slope (bpm_recovery_slope), VLF elevation duration, and cumulative leg movement (acc_auc_from_onset: median 13.6 in true awakenings vs. 4.4 in false alerts).",
+        body: "Expanding the analysis window to capture post-onset recovery (−180 s to +150 s) raised 5-fold CV Random Forest accuracy on accelerometer-equipped home events. Primary drivers were heart-rate recovery slope (bpm_recovery_slope), VLF elevation duration, and cumulative leg movement (acc_auc_from_onset: median 13.6 in true awakenings vs. 4.4 in false alerts).",
         metric: {
           value: "70.2% accuracy",
           label: "72.9% precision · 71.4% recall",
         },
       },
       {
-        title: "Infant RSA breaks adult filters, and hardware is the real bottleneck",
-        body: "Standard adult HRV artifact filters (rejecting >15% beat-to-beat PPI jumps) discarded ~75% of valid infant intervals and crippled VLF computation, because infants show strong, healthy respiratory sinus arrhythmia (RSA). Removing the filter restored valid HRV spectral calculation in 95% of epochs (1,160 / 1,220). At home, 244 sensor-contact drops and 119 Bluetooth disconnects outnumbered the 62 confirmed awakenings: physical contact stability mattered more than algorithmic threshold tuning.",
+        title: "Infant RSA invalidates adult filters; sensor stability dominates error",
+        body: "Standard adult HRV artifact filters (rejecting >15% beat-to-beat PPI jumps) discarded ~75% of valid infant intervals and degraded VLF computation due to strong, healthy respiratory sinus arrhythmia (RSA) in infants. Removing the adult filter restored valid HRV spectral calculation in 95% of epochs (1,160 / 1,220). In home telemetry, 244 sensor-contact drops and 119 Bluetooth disconnects outnumbered the 62 confirmed awakenings, indicating that physical contact stability outweighs algorithmic threshold tuning.",
         metric: {
           value: "95% of epochs",
           label: "valid HRV spectra (1,160 / 1,220) once the adult filter was removed",
@@ -189,24 +189,24 @@ export const profile = {
 
   intersection: {
     eyebrow: "THE INTERSECTION",
-    title: "Why a hybrid profile beats a siloed specialist.",
+    title: "Operating across finance, data, and engineering.",
     intro:
-      "Most teams hire for the model, the model's business case, or the operations around it, and then pay for the translation between them. This profile carries all three in one head.",
+      "Technical, clinical, and commercial work frequently lose fidelity at the handoffs between disciplines. My background spans all three, reducing translation friction from research to deployment.",
     cards: [
       {
         icon: "landmark",
         title: "Business & Financial Core",
-        body: "Deep fluency in unit economics, 5-year cash-flow models, cap tables and commercial viability. I build what moves the P&L, not just what looks cool.",
+        body: "Grounded in unit economics, 5-year cash-flow models, cap tables, and commercial viability—prioritizing measurable P&L impact and operational feasibility over technical novelty.",
       },
       {
         icon: "flask",
         title: "Scientific & Data Rigor",
-        body: "Testing hypotheses against real-world and clinical benchmarks, uncovering edge cases, and being brutally honest about where signal ends and noise begins.",
+        body: "Evaluating hypotheses against real-world and clinical benchmarks, surfacing edge cases early, and maintaining clear boundaries between validated signal and noise.",
       },
       {
         icon: "rocket",
         title: "Rapid End-to-End Execution",
-        body: "From an operational bottleneck or clinical hypothesis to a deployed, tested software product in days, not quarters.",
+        body: "Translating operational bottlenecks or clinical hypotheses into tested, deployed software—moving from raw data to working systems with disciplined speed.",
       },
     ],
   },
@@ -273,15 +273,15 @@ export const profile = {
   systems: {
     id: "systems",
     eyebrow: "SELECTED SYSTEMS",
-    title: "Systems I have built, framed as business problems.",
+    title: "Selected systems, framed by problem and outcome.",
     intro:
-      "Each entry leads with the problem and the outcome. Technical depth is one click away.",
+      "Each entry outlines the operational problem and measured outcome; architectural notes are available in the technical drawer.",
   },
 
   trackRecord: {
     id: "track-record",
     eyebrow: "TRACK RECORD",
-    title: "Capital, credit and code, in that order.",
+    title: "From capital advisory and credit underwriting to applied AI.",
     timeline: [
       {
         period: "2026 – Present",
@@ -322,9 +322,9 @@ export const profile = {
   contact: {
     id: "contact",
     eyebrow: "CONTACT & AVAILABILITY",
-    title: "Looking for my next high-impact challenge.",
+    title: "Open to high-impact roles and collaborations.",
     intro:
-      "I'm open to two kinds of work. If either fits, a short note with the problem and the stakes is the best way to start.",
+      "Available for full-time technical and strategic roles, clinical-AI collaborations, and select advisory or automation engagements. Reach out directly by email or LinkedIn to discuss scope.",
     tracks: [
       {
         title: "Key roles",
